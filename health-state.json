@@ -53,7 +53,7 @@
     "api.bileizhen.top": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.bugpk.com": {
       "consecutive_failures": 0,
@@ -131,9 +131,9 @@
       "last_status": "可用"
     },
     "api.xunhuisi.store": {
-      "consecutive_failures": 2,
-      "last_error": "timeout",
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "api.yaohud.cn": {
       "consecutive_failures": 0,
@@ -151,14 +151,14 @@
       "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "c.wwwweb.top": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "cp.chksz.top": {
       "consecutive_failures": 0,
@@ -168,7 +168,7 @@
     "cyapi.top": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "ffapi.cn": {
       "consecutive_failures": 0,
@@ -183,7 +183,7 @@
     "lxmusicapi.onrender.com": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -196,14 +196,14 @@
       "last_status": "可用"
     },
     "metings.qjqq.cn": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "music-api.gdstudio.xyz": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "music-dl.sayqz.com": {
       "consecutive_failures": 2,
@@ -231,8 +231,8 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_status": "异常"
     },
     "ncm.kangqiovo.com": {
@@ -241,9 +241,9 @@
       "last_status": "失效"
     },
     "oiapi.net": {
-      "consecutive_failures": 2,
-      "last_error": "timeout",
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "proxy.qishui.vsaa.cn": {
       "consecutive_failures": 2,
@@ -304,7 +304,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "异常",
+    "huibq": "可用",
     "hyw": "异常",
     "jiexiang": "可用",
     "juhe": "异常",
@@ -314,5 +314,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-14 14:58"
+  "updated_at": "2026-12-15 21:14"
 }
