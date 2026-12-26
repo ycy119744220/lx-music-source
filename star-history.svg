@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Star History">
 <title>Star History for pdone/lx-music-source</title>
-<desc>从 2026-10-25 到 2026-12-25，star 数从 10209 增长到 13784</desc>
+<desc>从 2026-10-25 到 2026-12-26，star 数从 10209 增长到 13841</desc>
 <style>
   .bg { fill: #ffffff; }
   .grid { stroke: #e5e7eb; stroke-width: 1; }
@@ -25,86 +25,87 @@
 </style>
 <rect class="bg" width="1200" height="320"/>
 <text class="title" x="64" y="22">pdone/lx-music-source · Star History</text>
-<text class="subtitle" x="1168" y="22" text-anchor="end">13784 ★</text>
+<text class="subtitle" x="1168" y="22" text-anchor="end">13841 ★</text>
 <line class="grid" x1="64" y1="272.00" x2="1168" y2="272.00"/>
 <line class="grid" x1="64" y1="213.00" x2="1168" y2="213.00"/>
 <line class="grid" x1="64" y1="154.00" x2="1168" y2="154.00"/>
 <line class="grid" x1="64" y1="95.00" x2="1168" y2="95.00"/>
 <line class="grid" x1="64" y1="36.00" x2="1168" y2="36.00"/>
 <text class="tlabel" x="54" y="276.00" text-anchor="end">0</text>
-<text class="tlabel" x="54" y="217.00" text-anchor="end">3625</text>
-<text class="tlabel" x="54" y="158.00" text-anchor="end">7250</text>
-<text class="tlabel" x="54" y="99.00" text-anchor="end">10875</text>
-<text class="tlabel" x="54" y="40.00" text-anchor="end">14500</text>
+<text class="tlabel" x="54" y="217.00" text-anchor="end">3650</text>
+<text class="tlabel" x="54" y="158.00" text-anchor="end">7300</text>
+<text class="tlabel" x="54" y="99.00" text-anchor="end">10950</text>
+<text class="tlabel" x="54" y="40.00" text-anchor="end">14600</text>
 <line class="axis" x1="64" y1="272" x2="1168" y2="272"/>
-<path class="area" d="M 64.00 272.00 L 64.00 105.84 L 82.40 105.22 L 100.80 104.42 L 119.20 104.03 L 137.60 103.04 L 156.00 102.03 L 174.40 101.17 L 192.80 100.03 L 211.20 99.23 L 229.60 98.32 L 248.00 97.46 L 266.40 96.58 L 284.80 95.85 L 303.20 94.93 L 321.60 94.01 L 340.00 93.18 L 358.40 92.38 L 376.80 91.83 L 395.20 90.82 L 413.60 90.18 L 432.00 89.38 L 450.40 88.52 L 468.80 87.59 L 487.20 86.50 L 505.60 85.59 L 524.00 84.86 L 542.40 84.31 L 560.80 83.48 L 579.20 82.74 L 597.60 81.90 L 616.00 81.07 L 634.40 80.32 L 652.80 79.28 L 671.20 78.37 L 689.60 77.42 L 708.00 76.40 L 726.40 75.34 L 744.80 73.60 L 763.20 72.47 L 781.60 71.29 L 800.00 69.69 L 818.40 68.34 L 836.80 66.99 L 855.20 65.92 L 873.60 64.84 L 892.00 63.52 L 910.40 61.96 L 928.80 60.27 L 947.20 59.23 L 965.60 57.89 L 984.00 56.54 L 1002.40 55.79 L 1020.80 55.03 L 1039.20 54.18 L 1057.60 53.50 L 1076.00 52.52 L 1094.40 51.54 L 1112.80 50.66 L 1131.20 49.66 L 1149.60 48.74 L 1168.00 47.65 L 1168.00 272.00 Z"/>
-<path class="line" d="M 64.00 105.84 L 82.40 105.22 L 100.80 104.42 L 119.20 104.03 L 137.60 103.04 L 156.00 102.03 L 174.40 101.17 L 192.80 100.03 L 211.20 99.23 L 229.60 98.32 L 248.00 97.46 L 266.40 96.58 L 284.80 95.85 L 303.20 94.93 L 321.60 94.01 L 340.00 93.18 L 358.40 92.38 L 376.80 91.83 L 395.20 90.82 L 413.60 90.18 L 432.00 89.38 L 450.40 88.52 L 468.80 87.59 L 487.20 86.50 L 505.60 85.59 L 524.00 84.86 L 542.40 84.31 L 560.80 83.48 L 579.20 82.74 L 597.60 81.90 L 616.00 81.07 L 634.40 80.32 L 652.80 79.28 L 671.20 78.37 L 689.60 77.42 L 708.00 76.40 L 726.40 75.34 L 744.80 73.60 L 763.20 72.47 L 781.60 71.29 L 800.00 69.69 L 818.40 68.34 L 836.80 66.99 L 855.20 65.92 L 873.60 64.84 L 892.00 63.52 L 910.40 61.96 L 928.80 60.27 L 947.20 59.23 L 965.60 57.89 L 984.00 56.54 L 1002.40 55.79 L 1020.80 55.03 L 1039.20 54.18 L 1057.60 53.50 L 1076.00 52.52 L 1094.40 51.54 L 1112.80 50.66 L 1131.20 49.66 L 1149.60 48.74 L 1168.00 47.65"/>
-<circle class="dot" cx="64.00" cy="105.84" r="2.5"/>
-<circle class="dot" cx="82.40" cy="105.22" r="2.5"/>
-<circle class="dot" cx="100.80" cy="104.42" r="2.5"/>
-<circle class="dot" cx="119.20" cy="104.03" r="2.5"/>
-<circle class="dot" cx="137.60" cy="103.04" r="2.5"/>
-<circle class="dot" cx="156.00" cy="102.03" r="2.5"/>
-<circle class="dot" cx="174.40" cy="101.17" r="2.5"/>
-<circle class="dot" cx="192.80" cy="100.03" r="2.5"/>
-<circle class="dot" cx="211.20" cy="99.23" r="2.5"/>
-<circle class="dot" cx="229.60" cy="98.32" r="2.5"/>
-<circle class="dot" cx="248.00" cy="97.46" r="2.5"/>
-<circle class="dot" cx="266.40" cy="96.58" r="2.5"/>
-<circle class="dot" cx="284.80" cy="95.85" r="2.5"/>
-<circle class="dot" cx="303.20" cy="94.93" r="2.5"/>
-<circle class="dot" cx="321.60" cy="94.01" r="2.5"/>
-<circle class="dot" cx="340.00" cy="93.18" r="2.5"/>
-<circle class="dot" cx="358.40" cy="92.38" r="2.5"/>
-<circle class="dot" cx="376.80" cy="91.83" r="2.5"/>
-<circle class="dot" cx="395.20" cy="90.82" r="2.5"/>
-<circle class="dot" cx="413.60" cy="90.18" r="2.5"/>
-<circle class="dot" cx="432.00" cy="89.38" r="2.5"/>
-<circle class="dot" cx="450.40" cy="88.52" r="2.5"/>
-<circle class="dot" cx="468.80" cy="87.59" r="2.5"/>
-<circle class="dot" cx="487.20" cy="86.50" r="2.5"/>
-<circle class="dot" cx="505.60" cy="85.59" r="2.5"/>
-<circle class="dot" cx="524.00" cy="84.86" r="2.5"/>
-<circle class="dot" cx="542.40" cy="84.31" r="2.5"/>
-<circle class="dot" cx="560.80" cy="83.48" r="2.5"/>
-<circle class="dot" cx="579.20" cy="82.74" r="2.5"/>
-<circle class="dot" cx="597.60" cy="81.90" r="2.5"/>
-<circle class="dot" cx="616.00" cy="81.07" r="2.5"/>
-<circle class="dot" cx="634.40" cy="80.32" r="2.5"/>
-<circle class="dot" cx="652.80" cy="79.28" r="2.5"/>
-<circle class="dot" cx="671.20" cy="78.37" r="2.5"/>
-<circle class="dot" cx="689.60" cy="77.42" r="2.5"/>
-<circle class="dot" cx="708.00" cy="76.40" r="2.5"/>
-<circle class="dot" cx="726.40" cy="75.34" r="2.5"/>
-<circle class="dot" cx="744.80" cy="73.60" r="2.5"/>
-<circle class="dot" cx="763.20" cy="72.47" r="2.5"/>
-<circle class="dot" cx="781.60" cy="71.29" r="2.5"/>
-<circle class="dot" cx="800.00" cy="69.69" r="2.5"/>
-<circle class="dot" cx="818.40" cy="68.34" r="2.5"/>
-<circle class="dot" cx="836.80" cy="66.99" r="2.5"/>
-<circle class="dot" cx="855.20" cy="65.92" r="2.5"/>
-<circle class="dot" cx="873.60" cy="64.84" r="2.5"/>
-<circle class="dot" cx="892.00" cy="63.52" r="2.5"/>
-<circle class="dot" cx="910.40" cy="61.96" r="2.5"/>
-<circle class="dot" cx="928.80" cy="60.27" r="2.5"/>
-<circle class="dot" cx="947.20" cy="59.23" r="2.5"/>
-<circle class="dot" cx="965.60" cy="57.89" r="2.5"/>
-<circle class="dot" cx="984.00" cy="56.54" r="2.5"/>
-<circle class="dot" cx="1002.40" cy="55.79" r="2.5"/>
-<circle class="dot" cx="1020.80" cy="55.03" r="2.5"/>
-<circle class="dot" cx="1039.20" cy="54.18" r="2.5"/>
-<circle class="dot" cx="1057.60" cy="53.50" r="2.5"/>
-<circle class="dot" cx="1076.00" cy="52.52" r="2.5"/>
-<circle class="dot" cx="1094.40" cy="51.54" r="2.5"/>
-<circle class="dot" cx="1112.80" cy="50.66" r="2.5"/>
-<circle class="dot" cx="1131.20" cy="49.66" r="2.5"/>
-<circle class="dot" cx="1149.60" cy="48.74" r="2.5"/>
-<circle class="dot" cx="1168.00" cy="47.65" r="2.5"/>
+<path class="area" d="M 64.00 272.00 L 64.00 106.98 L 82.10 106.36 L 100.20 105.57 L 118.30 105.18 L 136.39 104.20 L 154.49 103.20 L 172.59 102.34 L 190.69 101.21 L 208.79 100.42 L 226.89 99.51 L 244.98 98.65 L 263.08 97.78 L 281.18 97.05 L 299.28 96.15 L 317.38 95.23 L 335.48 94.40 L 353.57 93.61 L 371.67 93.06 L 389.77 92.06 L 407.87 91.43 L 425.97 90.64 L 444.07 89.78 L 462.16 88.86 L 480.26 87.77 L 498.36 86.87 L 516.46 86.14 L 534.56 85.59 L 552.66 84.77 L 570.75 84.04 L 588.85 83.20 L 606.95 82.38 L 625.05 81.63 L 643.15 80.60 L 661.25 79.69 L 679.34 78.75 L 697.44 77.74 L 715.54 76.69 L 733.64 74.96 L 751.74 73.84 L 769.84 72.66 L 787.93 71.08 L 806.03 69.74 L 824.13 68.39 L 842.23 67.33 L 860.33 66.26 L 878.43 64.95 L 896.52 63.40 L 914.62 61.72 L 932.72 60.68 L 950.82 59.36 L 968.92 58.02 L 987.02 57.27 L 1005.11 56.51 L 1023.21 55.67 L 1041.31 54.99 L 1059.41 54.02 L 1077.51 53.05 L 1095.61 52.18 L 1113.70 51.18 L 1131.80 50.27 L 1149.90 49.19 L 1168.00 48.27 L 1168.00 272.00 Z"/>
+<path class="line" d="M 64.00 106.98 L 82.10 106.36 L 100.20 105.57 L 118.30 105.18 L 136.39 104.20 L 154.49 103.20 L 172.59 102.34 L 190.69 101.21 L 208.79 100.42 L 226.89 99.51 L 244.98 98.65 L 263.08 97.78 L 281.18 97.05 L 299.28 96.15 L 317.38 95.23 L 335.48 94.40 L 353.57 93.61 L 371.67 93.06 L 389.77 92.06 L 407.87 91.43 L 425.97 90.64 L 444.07 89.78 L 462.16 88.86 L 480.26 87.77 L 498.36 86.87 L 516.46 86.14 L 534.56 85.59 L 552.66 84.77 L 570.75 84.04 L 588.85 83.20 L 606.95 82.38 L 625.05 81.63 L 643.15 80.60 L 661.25 79.69 L 679.34 78.75 L 697.44 77.74 L 715.54 76.69 L 733.64 74.96 L 751.74 73.84 L 769.84 72.66 L 787.93 71.08 L 806.03 69.74 L 824.13 68.39 L 842.23 67.33 L 860.33 66.26 L 878.43 64.95 L 896.52 63.40 L 914.62 61.72 L 932.72 60.68 L 950.82 59.36 L 968.92 58.02 L 987.02 57.27 L 1005.11 56.51 L 1023.21 55.67 L 1041.31 54.99 L 1059.41 54.02 L 1077.51 53.05 L 1095.61 52.18 L 1113.70 51.18 L 1131.80 50.27 L 1149.90 49.19 L 1168.00 48.27"/>
+<circle class="dot" cx="64.00" cy="106.98" r="2.5"/>
+<circle class="dot" cx="82.10" cy="106.36" r="2.5"/>
+<circle class="dot" cx="100.20" cy="105.57" r="2.5"/>
+<circle class="dot" cx="118.30" cy="105.18" r="2.5"/>
+<circle class="dot" cx="136.39" cy="104.20" r="2.5"/>
+<circle class="dot" cx="154.49" cy="103.20" r="2.5"/>
+<circle class="dot" cx="172.59" cy="102.34" r="2.5"/>
+<circle class="dot" cx="190.69" cy="101.21" r="2.5"/>
+<circle class="dot" cx="208.79" cy="100.42" r="2.5"/>
+<circle class="dot" cx="226.89" cy="99.51" r="2.5"/>
+<circle class="dot" cx="244.98" cy="98.65" r="2.5"/>
+<circle class="dot" cx="263.08" cy="97.78" r="2.5"/>
+<circle class="dot" cx="281.18" cy="97.05" r="2.5"/>
+<circle class="dot" cx="299.28" cy="96.15" r="2.5"/>
+<circle class="dot" cx="317.38" cy="95.23" r="2.5"/>
+<circle class="dot" cx="335.48" cy="94.40" r="2.5"/>
+<circle class="dot" cx="353.57" cy="93.61" r="2.5"/>
+<circle class="dot" cx="371.67" cy="93.06" r="2.5"/>
+<circle class="dot" cx="389.77" cy="92.06" r="2.5"/>
+<circle class="dot" cx="407.87" cy="91.43" r="2.5"/>
+<circle class="dot" cx="425.97" cy="90.64" r="2.5"/>
+<circle class="dot" cx="444.07" cy="89.78" r="2.5"/>
+<circle class="dot" cx="462.16" cy="88.86" r="2.5"/>
+<circle class="dot" cx="480.26" cy="87.77" r="2.5"/>
+<circle class="dot" cx="498.36" cy="86.87" r="2.5"/>
+<circle class="dot" cx="516.46" cy="86.14" r="2.5"/>
+<circle class="dot" cx="534.56" cy="85.59" r="2.5"/>
+<circle class="dot" cx="552.66" cy="84.77" r="2.5"/>
+<circle class="dot" cx="570.75" cy="84.04" r="2.5"/>
+<circle class="dot" cx="588.85" cy="83.20" r="2.5"/>
+<circle class="dot" cx="606.95" cy="82.38" r="2.5"/>
+<circle class="dot" cx="625.05" cy="81.63" r="2.5"/>
+<circle class="dot" cx="643.15" cy="80.60" r="2.5"/>
+<circle class="dot" cx="661.25" cy="79.69" r="2.5"/>
+<circle class="dot" cx="679.34" cy="78.75" r="2.5"/>
+<circle class="dot" cx="697.44" cy="77.74" r="2.5"/>
+<circle class="dot" cx="715.54" cy="76.69" r="2.5"/>
+<circle class="dot" cx="733.64" cy="74.96" r="2.5"/>
+<circle class="dot" cx="751.74" cy="73.84" r="2.5"/>
+<circle class="dot" cx="769.84" cy="72.66" r="2.5"/>
+<circle class="dot" cx="787.93" cy="71.08" r="2.5"/>
+<circle class="dot" cx="806.03" cy="69.74" r="2.5"/>
+<circle class="dot" cx="824.13" cy="68.39" r="2.5"/>
+<circle class="dot" cx="842.23" cy="67.33" r="2.5"/>
+<circle class="dot" cx="860.33" cy="66.26" r="2.5"/>
+<circle class="dot" cx="878.43" cy="64.95" r="2.5"/>
+<circle class="dot" cx="896.52" cy="63.40" r="2.5"/>
+<circle class="dot" cx="914.62" cy="61.72" r="2.5"/>
+<circle class="dot" cx="932.72" cy="60.68" r="2.5"/>
+<circle class="dot" cx="950.82" cy="59.36" r="2.5"/>
+<circle class="dot" cx="968.92" cy="58.02" r="2.5"/>
+<circle class="dot" cx="987.02" cy="57.27" r="2.5"/>
+<circle class="dot" cx="1005.11" cy="56.51" r="2.5"/>
+<circle class="dot" cx="1023.21" cy="55.67" r="2.5"/>
+<circle class="dot" cx="1041.31" cy="54.99" r="2.5"/>
+<circle class="dot" cx="1059.41" cy="54.02" r="2.5"/>
+<circle class="dot" cx="1077.51" cy="53.05" r="2.5"/>
+<circle class="dot" cx="1095.61" cy="52.18" r="2.5"/>
+<circle class="dot" cx="1113.70" cy="51.18" r="2.5"/>
+<circle class="dot" cx="1131.80" cy="50.27" r="2.5"/>
+<circle class="dot" cx="1149.90" cy="49.19" r="2.5"/>
+<circle class="dot" cx="1168.00" cy="48.27" r="2.5"/>
 <text class="tlabel" x="64.00" y="294" text-anchor="middle">2026-10-25</text>
-<text class="tlabel" x="248.00" y="294" text-anchor="middle">11-04</text>
-<text class="tlabel" x="432.00" y="294" text-anchor="middle">11-14</text>
-<text class="tlabel" x="616.00" y="294" text-anchor="middle">11-24</text>
-<text class="tlabel" x="800.00" y="294" text-anchor="middle">12-05</text>
-<text class="tlabel" x="984.00" y="294" text-anchor="middle">12-15</text>
-<text class="tlabel" x="1168.00" y="294" text-anchor="middle">2026-12-25</text>
+<text class="tlabel" x="244.98" y="294" text-anchor="middle">11-04</text>
+<text class="tlabel" x="425.97" y="294" text-anchor="middle">11-14</text>
+<text class="tlabel" x="625.05" y="294" text-anchor="middle">11-25</text>
+<text class="tlabel" x="806.03" y="294" text-anchor="middle">12-06</text>
+<text class="tlabel" x="987.02" y="294" text-anchor="middle">12-16</text>
+<text class="tlabel" x="1168.00" y="294" text-anchor="middle">2026-12-26</text>
 </svg>
